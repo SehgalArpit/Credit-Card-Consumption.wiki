@@ -1,19 +1,4 @@
-Welcome to the Credit-Card-Consumption wiki!
 
-Overview
-The Customer Spend Analysis project explores various factors contributing to customer spending behaviors, repayment patterns, and yearly trends for different product categories across various cities. The analysis leverages data processing, grouping, and visualization techniques to provide valuable insights for business decision-making.
-
-Key Findings
-Age Group with Maximum Spend
-
-The customers were grouped into age bins for the analysis:
-18-31
-31-43
-43-55
-55-67
-67-79
-The analysis shows that the 43-55 age group spends the most, with a total spend of ₹80,737,505.37.
-Top 10 Customers in Terms of Repayment
 
 The top customers who repaid the most are:
 A60: ₹10,428,573.54
